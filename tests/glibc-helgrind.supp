@@ -1,0 +1,6 @@
+{
+   glibc_cond_timedwait_internal_signal
+   Helgrind:Misc
+   fun:pthread_cond_signal_WRK
+   fun:__pthread_cond_wait_common
+}
